@@ -4,10 +4,11 @@ description: "Mets en pratique les fonctions Python en aidant tes collègues sta
 show_toc: true
 ---
 
-Merci de terminer la ressource précédente en premier !
-{:.alert-warning}
+## Pré-requis
 
-[3.2 Python - Functions - Helping Statisticians - Part 1](https://simplonco.github.io/data-3-2-python-functions-helping-statisticians-part-1/)
+Avoir validé la ressource suivante :
+
+[Voir la ressource "3.2 Python - Functions - Helping Statisticians - Part 1"](https://simplonco.github.io/data-3-2-python-functions-helping-statisticians-part-1/)
 
 Tes collègues sont impressionnés ! Tu as gagné leur confiance. Du coup ils te donnent encore plus de travail. Les choses sérieuses commencent 🤓
 
